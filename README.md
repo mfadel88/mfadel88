@@ -1,17 +1,17 @@
 [![MasterHead](https://www.thegioimaychu.vn/blog/wp-content/uploads/2020/05/kubernetes.png)](https://mfadel88.io)
 <h1 align="center">Hi 👋, I'm Mohammed Fadel</h1>
-<h3 align="center">DevOps and system Engineer</h3>
+<h3 align="center">DevOps and Platform Engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mfadel88&label=Profile%20views&color=0e75b6&style=flat" alt="mfadel88" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mfadel88" alt="mfadel88" /></a> </p>
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/48166328/87433509-02119980-c607-11ea-8285-f1136a57d3d2.gif">
-- 🌱 I’m currently learning **DevOps and Automation tools**
+- 🌱 I’m a DevOps & Site Reliability Engineer with 7+ years of experience 
 
-- 👨‍💻 All of my projects are available at [https://github.com/mfadel88](https://github.com/mfadel88)
+- 👨‍💻 Some of my projects are available at [https://github.com/mfadel88](https://github.com/mfadel88)
 
-- 💬 Ask me about **Kubernetes, Docker, Terraform, Ansible, CI/CD, AWS, Linux, Bash scripting, Cloud formation, Windows Server, Microfocus monitoring tools, and Remedy operations system**
+- 💬 Ask me about **Kubernetes, Docker, Helm, OpenShift, Terraform, Ansible, CI/CD, AWS, GCP, Alibaba Cloud, VMware vSphere, Rancher, Linux, Bash scripting, CloudFormation, ArgoCD, Nexus, NexusIQ, SonarQube, Trivy, Prometheus, Grafana, ELK Stack, MongoDB, PostgreSQL, MSSQL, MySQL, Redis, RabbitMQ and Kafka, Windows Server, Microfocus monitoring tools, and Remedy operations system**
 
 - 📫 How to reach me **engmohamedfadel838@gmail.com**
 
